@@ -1,0 +1,5 @@
+venv/
+.snakemake/
+__pycache__/
+*.pyc
+bird_statistics.csv
